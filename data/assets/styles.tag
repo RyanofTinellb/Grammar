@@ -130,6 +130,7 @@ gloss:
   props:
     italics: true
   type: span
+glossing: div
 h1:
   type: heading
   keys:
@@ -285,6 +286,18 @@ season:
     string: $lookup$|$node$
     category: season
   pipe: '">'
+sentence:
+  props:
+    left: 50
+  type: interlinear
+  interlinear:
+    start: <span class="word">
+    end: </span>
+  open: <div class="sentence">
+  start: <div class="word">
+  end: </div>
+  close: </div>
+  pipe: '&NoBreak;'
 sentence-list:
   props:
     left: 5
@@ -348,6 +361,7 @@ tinellbian:
     font: tinellbian
     ime: tinellbian
   type: span
+transcription: div
 transliteration:
   keys:
     'off': Return
