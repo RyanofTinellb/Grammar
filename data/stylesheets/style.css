@@ -203,7 +203,7 @@ main .sample p:has(.tinellbian[lang$="hl"]) {
     margin-block-start: 0.5lh;
 }
 
-main .interlinear p:has(.tinellbian[lang$="hl"]) {
+main details p:has(.tinellbian[lang$="hl"]) {
     direction: rtl;
     text-align: right;
     width: fit-content;
@@ -228,13 +228,13 @@ main .interlinear .paragraph {
 
 }
 /* <div sentence><div word><span word> */
-main .interlinear .sentence {
+main .sentence {
     display: flex;
     flex-wrap: wrap;
     gap: 1em;
 }
 
-main .interlinear .sentence div.word {
+main .sentence div.word {
     display: flex;
     flex-direction: column;
     white-space: nowrap;

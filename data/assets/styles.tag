@@ -79,10 +79,14 @@ details|example:
   pipe: '&NoBreak;'
   props:
     background: '#cfc'
+  start: <p>
+  end: </p>
   type: block
 details|folding:
   key: Alt-F
   pipe: '&NoBreak;'
+  start: <p>
+  end: </p>
   props:
     left: 20
   type: block

@@ -412,6 +412,7 @@ entries:
                           - h subjunctive | -lanu | -negi</tbody></table>
                           position: '7.29'
                           date: '2026-03-30'
+                      date: null
                   date: '2025-03-16'
                   position: '3.0'
                   text:
@@ -665,13 +666,15 @@ entries:
                           - There can be a suffixed <dictionary@x-tlb-hl>ju’i</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>よい</tinellbian@x-tlb-hl> <gloss>link</gloss> for spouses’ offspring and parents’ spouses.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>sappahiju’i</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>さっぱひよい</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>さっぱひよい</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>sappahi</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>ju’i</dictionary@x-tlb-hl>
-                          - father;1<abbr>gen</abbr>-link</details|folding>
+                          - father;1<abbr>gen</abbr>-link</details|folding></sentence>
                           - “my step-father”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>tuju’iba</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>とよいば</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>とよいば</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>tu</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>ju’i</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ba</dictionary@x-tlb-hl>
-                          - offspring-link-2<abbr>gen</abbr></details|folding>
+                          - offspring-link-2<abbr>gen</abbr></details|folding></sentence>
                           - “your step-daughter”</block></wordlist>
                           - Other kinship terms began as nuclear family names, but were thence extended across a generation. So <dictionary@x-tlb-hl>kaqqa</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>かっげ</tinellbian@x-tlb-hl> <gloss>elder sibling</gloss> and <dictionary@x-tlb-hl>kica</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>きや</tinellbian@x-tlb-hl> <gloss>younger sibling</gloss> can also be applied to cousins.
                           title: High Lulani Kinship - A Grammar of the Tinellbian Languages
@@ -770,25 +773,29 @@ entries:
                           - <h2>Using Numbers</h2>
                           - Ordinal and cardinal numbers are used in noun phrases, and are inserted between any case markers or adpositions, and the noun.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>nuruju kimilli</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>ぬるよ きみっえ</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>ぬるよきみっえ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>ぬるよ きみっえ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>nuru</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-uju</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kimilli</dictionary@x-tlb-hl>
-                          - four-<abbr>ord</abbr> king</details|folding>
+                          - four-<abbr>ord</abbr> king</details|folding></sentence>
                           - “the fourth king”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>kalusalumi lulani</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>かをさをみ をわに</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>かをさをみをわに</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>かをさをみ をわに</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>kalu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-salumi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lulani</dictionary@x-tlb-hl>
-                          - <abbr>abl</abbr>-seven queen</details|folding>
+                          - <abbr>abl</abbr>-seven queen</details|folding></sentence>
                           - “due to the seven queens.”</block></wordlist>
                           - Numbers can be suffixed to a noun to denote not the quantity, but a quality.<wordlist><block>
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>salumi sinnadi</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>さをみ せっなで</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>さをみせっなで</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>さをみ せっなで</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>salumi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>sinnadi</dictionary@x-tlb-hl>
-                          - seven book</details|folding>
+                          - seven book</details|folding></sentence>
                           - “seven books”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>sinnasalumi</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>せっなさをみ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>せっなさをみ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>sinnasalumi</dictionary@x-tlb-hl>
-                          - story-seven</details|folding>
+                          - story-seven</details|folding></sentence>
                           - “septet”</block></wordlist>
                           - The number <dictionary@x-tlb-hl>ra</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>ら</tinellbian@x-tlb-hl> <gloss>two</gloss> can be used in this way to refer to a pair of something.
                           - <wordlist><block><dictionary@x-tlb-hl>luffura</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>をっふら</tinellbian@x-tlb-hl> <gloss>eyes</gloss>
@@ -814,52 +821,60 @@ entries:
                           - The most basic use for an adposition is prefixed to a noun (called the <b>object</b> of the adposition) to signify where the action is taking place with relation to a reference.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>di’i’uja</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>でいうぢ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>でいうぢ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>di</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>’i’uja</dictionary@x-tlb-hl>
-                          - up-table</details|folding>
+                          - up-table</details|folding></sentence>
                           - “atop the table”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>harul·lani</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>はるをわに</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>はるをわに</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>haru</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>lulani</dictionary@x-tlb-hl>
-                          - with-queen</details|folding>
+                          - with-queen</details|folding></sentence>
                           - “with the queen”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>nicula</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>にゆわ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>にゆわ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>ni</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>cula</dictionary@x-tlb-hl>
-                          - at-egg</details|folding>
+                          - at-egg</details|folding></sentence>
                           - “in an egg”</block></wordlist>
                           - Their nature as a prefix continues to apply even when the noun is already case-marked
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>qakalu’ita’i</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>げかをいたい</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>げかをいたい</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>qa</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>kalu-</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>’ita’i</dictionary@x-tlb-hl>
-                          - down-<abbr>abl</abbr>-car
+                          - down-<abbr>abl</abbr>-car</sentence>
                           - </details|folding>“down from the cart”</block></wordlist>
                           - <h4>Government</h4>
                           - When the object of an adposition is an <internal-link@x-tlb-hl>animate</internal-link@x-tlb-hl> <internal-link@x-tlb-hl>personal pronoun</internal-link@x-tlb-hl>, they can take different cases depending on the adposition.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>harupixi</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>はるぴし</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>はるぴし</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>haru</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>pixi</dictionary@x-tlb-hl>
-                          - with-<abbr>1dat</abbr>
+                          - with-<abbr>1dat</abbr></sentence>
                           - 'lit: “with to me” </details|folding>'
                           - “with me”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>susacu</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>すさゆ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>すさゆ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>su</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>sacu</dictionary@x-tlb-hl>
-                          - than-<abbr>2abl</abbr>
+                          - than-<abbr>2abl</abbr></sentence>
                           - 'lit: “than from you”</details|folding>'
                           - “than you”</block></wordlist>
                           - <h3>As a Nominal or Verbal Modifier</h3>
                           - 'Adpositions can be used to form compound nouns:'
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>gusu’adi</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl> ぐすあで</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>ぐすあで</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl> ぐすあで</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>gusu</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>’adi</dictionary@x-tlb-hl>
-                          - person-near
+                          - person-near</sentence>
                           - 'lit: “nearby people”</details|folding>'
                           - “neighbours”</block></wordlist>
                           - 'and compound verbs:'
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>jannigibi</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl> ぢっにぎび</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>ぢっにぎび</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl> ぢっにぎび</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>janni</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>gibi</dictionary@x-tlb-hl>
-                          - move-east
+                          - move-east</sentence>
                           - </details|folding>“to go east”</block></wordlist>
                           - <h3>As an Adverb</h3>
                           - Adpositions can be used independently to show the position of the action relative to the speaker, or the direction in which the action proceeds. Unlike other adverbs, these are placed before or instead of the auxiliary.
@@ -1119,60 +1134,70 @@ entries:
                               - This latter example exploits the ability to swap dative and object for <internal-link@x-tlb-hl>motive verbs</internal-link@x-tlb-hl>.
                               - Reduplicated indefinite pronouns with suffixed -<dictionary@x-tlb-hl>ta</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>た</tinellbian@x-tlb-hl> <gloss>and</gloss> are used for emphasis.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>sama samata?</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>さま さまた</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>さまさまた</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>さま さまた</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>sama</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>sama</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ta</dictionary@x-tlb-hl>?
-                              - what what-and?
+                              - what what-and?</sentence>
                               - 'lit.: “what and what?”</details|folding>'
                               - “what the…?”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>ci’u ci’uta</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>ちう ちうた</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>ちうちうた</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>ちう ちうた</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>ci’u</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>ci’u</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ta</dictionary@x-tlb-hl>
-                              - nothing nothing-and
+                              - nothing nothing-and</sentence>
                               - 'lit.: “nothing and nothing”</details|folding>'
                               - “nothing and no one”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>qa’i qa’ita</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>げい げいた</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>げいげいた</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>げい げいた</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>qa’i</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>qa’i</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ta</dictionary@x-tlb-hl>
-                              - nowhere nowhere-and
+                              - nowhere nowhere-and</sentence>
                               - 'lit.: “never and nowhere”</details|folding>'
                               - “never ever”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>’aba ’abata</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>あば あばた</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>あばあばた</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>あば あばた</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>’aba</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’aba</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ta</dictionary@x-tlb-hl>
-                              - everything everything-and
+                              - everything everything-and</sentence>
                               - 'lit.: “everything and everything”</details|folding>'
                               - “absolutely everybody”</block></wordlist>
                               - <h2>Object Determiner</h2>
                               - Object determiners act as determiners. In most cases, derivations from the object noun forms are obvious.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>takacu</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>たかゆ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>たかゆ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>taka</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-cu</dictionary@x-tlb-hl>
-                              - sound-nothing</details|folding>
+                              - sound-nothing</details|folding></sentence>
                               - “no sound”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>kanafamari</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>かなへまり</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>かなへまり</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>kanafa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-mari</dictionary@x-tlb-hl>
-                              - country-this</details|folding>
+                              - country-this</details|folding></sentence>
                               - “this country”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>lulanimi</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>をわにみ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>をわにみ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>lulani</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-mi</dictionary@x-tlb-hl>
-                              - queen-some</details|folding>
+                              - queen-some</details|folding></sentence>
                               - “some monarch”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>kulu’aba</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>くをあば</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>くをあば</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>kulu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-’aba</dictionary@x-tlb-hl>
-                              - fork-every</details|folding>
+                              - fork-every</details|folding></sentence>
                               - “every fork”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>nullidiku</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>ぬっえでく</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>ぬっえでく</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>nulli</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-diku</dictionary@x-tlb-hl>
-                              - mountain-what</details|folding>
+                              - mountain-what</details|folding></sentence>
                               - “which mountain?”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>’usu’aba filli’abata</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>うすあば べっえあばた</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>うすあばべっえあばた</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>うすあば べっえあばた</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>’usu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-’aba</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>filli</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-’aba</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ta</dictionary@x-tlb-hl>
-                              - <abbr>1int</abbr>-every <abbr>2int</abbr>-every-and</details|folding>
+                              - <abbr>1int</abbr>-every <abbr>2int</abbr>-every-and</details|folding></sentence>
                               - “every me and every you”</block></wordlist>
                               - <h2>Place</h2>
                               - 'Place pronouns are used for locations in any, some or all of: space, time, reality and <dictionary@en>gingla</dictionary@en>. They can function as <internal-link@x-tlb-hl>adverbial adpositions</internal-link@x-tlb-hl>,'
@@ -1312,71 +1337,83 @@ entries:
                               - Possession is alienable when the possessed item can be transferred from one owner to another. Alienable possessions include objects bought or received by a person. There is no inanimate alienable genitive pronoun as objects cannot own anything.
                               - The structure of the possessive phrase for alienable possession is “<gloss>possessor</gloss> <strong>genitive</strong> <gloss>possessed”.</gloss>
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>julliga disi kulu</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>よっえが でせ くを</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>よっえがでせくを</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>よっえが でせ くを</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>julliga</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>disi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kulu</dictionary@x-tlb-hl>
-                              - mother <abbr>3ani;gen</abbr> fork
+                              - mother <abbr>3ani;gen</abbr> fork</sentence>
                               - 'lit: “the mother, her fork”</details|folding>'
                               - “the mother’s fork”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>su’a ’ita’i</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>すあ いたい</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>すあいたい</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>すあ いたい</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>su’a</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’ita’i</dictionary@x-tlb-hl>
-                              - <abbr>3top;gen</abbr> car</details|folding>
+                              - <abbr>3top;gen</abbr> car</details|folding></sentence>
                               - “her car”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>pagu xissata</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>ぱぐ しっさた</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>ぱぐしっさた</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>ぱぐ しっさた</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>pagu</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>xissata</dictionary@x-tlb-hl>
-                              - <abbr>1gen</abbr> musical_instrument</details|folding>
+                              - <abbr>1gen</abbr> musical_instrument</details|folding></sentence>
                               - “my musical instrument”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>disi nukki</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>でせ ぬっき</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>でせぬっき</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>でせ ぬっき</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>disi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nukki</dictionary@x-tlb-hl>
-                              - <abbr>3ani;gen</abbr> strawberry</details|folding>
+                              - <abbr>3ani;gen</abbr> strawberry</details|folding></sentence>
                               - “his strawberry”
                               - </block></wordlist>This structure is also used in a hierarchy when the ‘possessor’ is of higher rank than the ‘possessed’.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>Pagu mifasu.</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>。ぱぐ みへす。</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>。ぱぐみへす。</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>。ぱぐ みへす。</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>pagu</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>mifasu</dictionary@x-tlb-hl>.
-                              - <abbr>1gen</abbr> subject.</details|folding>
+                              - <abbr>1gen</abbr> subject.</details|folding></sentence>
                               - “My vassal”</block></wordlist>
                               - <h3>Inalienable Possession</h3>
                               - Inalienable possession refers to items which are unable to be transferred from one individual to another. Inalienable possessions include relatives, parts of the body and objects created by a person.
                               - For inalienable possession, as well as genitive constructions that do not involve literal possession, the structure is “<gloss>possessed</gloss>-<strong>genitive</strong> <gloss>possessor</gloss>“, that is, the genitive marker is an enclitic on the possessed item. This marker is always the third person inanimate genitive pronoun, unless the possessor is a plain pronoun.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>kahipahi</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>かひぱひ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>かひぱひ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>kahi</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-pahi</dictionary@x-tlb-hl>
-                              - arm-<abbr>1gen</abbr></details|folding>
+                              - arm-<abbr>1gen</abbr></details|folding></sentence>
                               - “my arm”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>kitisuqa lulani</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>きてすげ をわに</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>きてすげをわに</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>きてすげ をわに</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>kitisu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lulani</dictionary@x-tlb-hl>
-                              - father-<abbr>gen</abbr> queen</details|folding>
+                              - father-<abbr>gen</abbr> queen</details|folding></sentence>
                               - “the queen’s father”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>hafiqa nasiʔu</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>はべげ なせっう</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>はべげなせっう</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>はべげ なせっう</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>hafi</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nasiʔu</dictionary@x-tlb-hl>
-                              - sheep-<abbr>gen</abbr> field</details|folding>
+                              - sheep-<abbr>gen</abbr> field</details|folding></sentence>
                               - “the sheep field”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>Ra’aniqa ʔIkinnisa</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>らあにげ いきっにさ</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>らあにげいきっにさ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>らあにげ いきっにさ</tinellbian@x-tlb-hl>
                               - Ra’ani:<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> ʔIkinnisa
-                              - Ryan-<abbr>gen</abbr> Eakins</details|folding>
+                              - Ryan-<abbr>gen</abbr> Eakins</details|folding></sentence>
                               - “Ryan (of the family) Eakins”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>Sa’imiqa Tinalli</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>さいみげ てなっえ</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>さいみげてなっえ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>さいみげ てなっえ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>Sa’imi</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>Tinalli</dictionary@x-tlb-hl>
-                              - Caëmi-<abbr>gen</abbr> Tinellb</details|folding>
+                              - Caëmi-<abbr>gen</abbr> Tinellb</details|folding></sentence>
                               - “Caëmi of Tinellb”</block></wordlist>
                               - This structure is also used in a hierarchy when the ‘possessor’ is of lower rank than the ‘possessed’, in contrast to the alienable example above.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>lulanipahi</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>をわにぱひ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>をわにぱひ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>lulani</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-pahi</dictionary@x-tlb-hl>
-                              - monarch-<abbr>1gen</abbr></details|folding>
+                              - monarch-<abbr>1gen</abbr></details|folding></sentence>
                               - “my queen”</block></wordlist>
                               - Items inalienably possessed by the topic appear without a genitive pronoun.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>’ara</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl> あら</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>あら</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl> あら</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>’ara</dictionary@x-tlb-hl>
-                              - face</details|folding>
+                              - face</details|folding></sentence>
                               - “the face” / “his face”</block></wordlist>
                               - Some kinship terms have suppletive forms when used with a plain possessive pronoun. See <internal>../../apocrypha/kinship.html#nuclearfamily|that section</internal> for details.
                               title: High Lulani Personal Pro-forms - A Grammar of the Tinellbian Languages
@@ -1482,26 +1519,29 @@ entries:
                               - Numbers can be suffixed to denote other times.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>musahha</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>むさっは</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>むさっは</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>musa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-hha</dictionary@x-tlb-hl>
-                              - day-zero
+                              - day-zero</sentence>
                               - 'lit: “0-day”</details|folding>'
                               - “yesterday”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>musara</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>むさら</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>むさら</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>musa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ra</dictionary@x-tlb-hl>
-                              - day-two
+                              - day-two</sentence>
                               - 'lit: “2-day”</details|folding>'
                               - “tomorrow”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>larumu</transliteration@x-tlb-hl></summary|folding>
                               - <tinellbian@x-tlb-hl>わるむ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>わるむ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>laru</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>mu</dictionary@x-tlb-hl>
-                              - year-minus_one
+                              - year-minus_one</sentence>
                               - 'lit.: “<overline>1</overline>-year”</details|folding>'
                               - “two years ago”</block></wordlist>
                               - "\t"
                               title: High Lulani Adverbs - A Grammar of the Tinellbian Languages
                           date: '2026-11-27'
-                          position: '78.9'
+                          position: '78.7'
                           text:
                           - <h1>Nouns</h1>
                           - Common and proper nouns are open classes; the pronouns are closed. Nouns are classified according to four criteria. Wordlists on this page show examples of each type.
@@ -1542,35 +1582,41 @@ entries:
                           - The first part of a compound noun must be a noun, and the subsequent parts specify the meaning of that noun. These parts can be nouns or verbs. The whole noun is usually written without spaces. The syllabification and stress of nonce words are determined on a stem-by-stem basis. However, a compound in common use will start being treated whole.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>jifiru’inulli</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>じべるいぬっえ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>じべるいぬっえ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>jifiru’i</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>nulli</dictionary@x-tlb-hl>
-                          - lake-mountain</details|folding>
+                          - lake-mountain</sentence></details|folding>
                           - “mountain lake”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>xu’abaju</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>ずあばよ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>ずあばよ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>xu’a</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>baju</dictionary@x-tlb-hl>
-                          - bird-blue</details|folding>
+                          - bird-blue</sentence></details|folding>
                           - “bluebird”</block></wordlist>
                           - <h3>Derived</h3>
                           - These nouns are derived from stem or compound nouns, or from other parts of speech, by means of <internal-link@x-tlb-hl>suffixes</internal-link@x-tlb-hl>.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>dasada</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>ださだ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>ださだ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>dasa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-da</dictionary@x-tlb-hl>
-                          - passion-<abbr>neg</abbr></details|folding>
+                          - passion-<abbr>neg</abbr></sentence></details|folding>
                           - “anger”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>lannuhu</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>わっぬほ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>わっぬほ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>lannu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-hu</dictionary@x-tlb-hl>
-                          - protein-outwards</details|folding>
+                          - protein-outwards</sentence></details|folding>
                           - “stomach”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>’aggami</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>あっがみ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>あっがみ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>’agga</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-mi</dictionary@x-tlb-hl>
-                          - law-giver</details|folding>
+                          - law-giver</sentence></details|folding>
                           - “police officer”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>sinnadi</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>せっなで</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>せっなで</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>sinna</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-di</dictionary@x-tlb-hl>
-                          - story-<abbr>nmn</abbr></details|folding>
+                          - story-<abbr>nmn</abbr></sentence></details|folding>
                           - “book”</block></wordlist>
                           - <h2>Animacy
                           - </h2>This determines which derivational suffixes can be applied, and which pronouns are used as reference.
@@ -2248,18 +2294,21 @@ entries:
                           - In order to extend or specify meaning,  verbs can be compounded much as a noun can. Compound verbs are, however, much more common than compound nouns, to make up for the relative lack of stem verbs.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>’isinna</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>いせっな</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>いせっな</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>’i</dictionary@x-tlb-hl> + <dictionary@x-tlb-hl>sinna</dictionary@x-tlb-hl>
-                          - say-story</details|folding>
+                          - say-story</details|folding></sentence>
                           - “to tell a story”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>dissu’ahati</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>でっすあはて</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>でっすあはて</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>dissu</dictionary@x-tlb-hl> + <dictionary@x-tlb-hl>’ahati</dictionary@x-tlb-hl>
-                          - feel-happiness</details|folding>
+                          - feel-happiness</details|folding></sentence>
                           - “to be happy”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>pamila</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>ぱみわ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>ぱみわ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>pa</dictionary@x-tlb-hl> + <dictionary@x-tlb-hl>mila</dictionary@x-tlb-hl>
-                          - think-surroundings</details|folding>
+                          - think-surroundings</details|folding></sentence>
                           - “to be conscious”</block></wordlist>
                           title: High Lulani Verbs - A Grammar of the Tinellbian Languages
                       date: '2024-05-11'
@@ -4121,28 +4170,32 @@ entries:
                           - <wordlist><block><dictionary@x-tlb-hl>sacu</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>さゆ</tinellbian@x-tlb-hl> <gloss>because of you</gloss> / <gloss>from you</gloss></block></wordlist>
                           - The clitic is <dictionary@x-tlb-hl>kalu-</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>かを</tinellbian@x-tlb-hl>.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>kaluTinalli janni</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl> かをてなっえ ぢっに</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>かをてなっえぢっに</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl> かをてなっえ ぢっに</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>kalu</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>Tinalli</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>janni</dictionary@x-tlb-hl>
-                          - <abbr>abl</abbr>-Tinellb move</details|folding>
+                          - <abbr>abl</abbr>-Tinellb move</details|folding></sentence>
                           - “come from Tinellb”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>kalukimilli kuffa</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>かをきみっえ くっへ</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>かをきみっえくっへ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>かをきみっえ くっへ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>kalu</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>kimilli</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kuffa</dictionary@x-tlb-hl>
-                          - <abbr>abl</abbr>-king give</details|folding>
+                          - <abbr>abl</abbr>-king give</details|folding></sentence>
                           - “given by the king”</block></wordlist>
                           - <h3>Dative</h3>
                           - The dative case was originally only used to mark the receiver with verbs of giving and transfer. The meaning has since broadened to show indirectness on the part of the patient for a number of verbs, including verbs of perception and emotion.
                           - <wordlist><block><dictionary@x-tlb-hl>pixi</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>ぴし</tinellbian@x-tlb-hl> <gloss>to me</gloss></block></wordlist>
                           - The clitic is <dictionary@x-tlb-hl>ku-</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>く</tinellbian@x-tlb-hl> .
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>kuʔirri’a janni</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>くいっりあ ぢっに</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>くいっりあぢっに</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>くいっりあ ぢっに</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>ku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ʔirri’a</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>janni</dictionary@x-tlb-hl>
-                          - <abbr>dat</abbr>-Irìa move</details|folding>
+                          - <abbr>dat</abbr>-Irìa move</details|folding></sentence>
                           - “go to Irìa”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>kululani kuffa</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>くをわに くっへ</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>くをわにくっへ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>くをわに くっへ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>ku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-lulani</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kuffa</dictionary@x-tlb-hl>
-                          - <abbr>dat</abbr>-queen give</details|folding>
+                          - <abbr>dat</abbr>-queen give</details|folding></sentence>
                           - “give to the queen”</block></wordlist>
                           title: High Lulani Case - A Grammar of the Tinellbian Languages
                         Dependent Clauses:
@@ -4154,70 +4207,82 @@ entries:
                               - <h1>Relative Clauses</h1>
                               - Relative clauses specify the noun by describing it. They begin with the relativiser <dictionary@x-tlb-hl>xiku</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>しく</tinellbian@x-tlb-hl> and are placed before the modified noun, The auxiliary is not optional, and is given a rising tone. Only subjects can be relativised. Other cases must be promoted to subject.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>Xiku lu’i kimilli pi lulani</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>しく をい きみっえ ぴ をわに</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>しくをいきみっえぴをわに</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>しく をい きみっえ ぴ をわに</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>xiku</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lu’i</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kimilli</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>pi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lulani</dictionary@x-tlb-hl>
-                              - <abbr>rel</abbr> love king <abbr>pst;sta</abbr> queen</details|folding>
+                              - <abbr>rel</abbr> love king <abbr>pst;sta</abbr> queen</details|folding></sentence>
                               - “The queen who loved the king”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>Xiku kalukimilli lu’illu pi lulani</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>しく かをきみっえ をいっを ぴ をわに</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>しくかをきみっえをいっをぴをわに</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>しく かをきみっえ をいっを ぴ をわに</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>xiku</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kalu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-kimilli</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lu’i</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-illu</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>pi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lulani</dictionary@x-tlb-hl>
-                              - <abbr>rel</abbr> <abbr>abl</abbr>-king love-<abbr>psv</abbr> <abbr>pst;sta</abbr> queen</details|folding>
+                              - <abbr>rel</abbr> <abbr>abl</abbr>-king love-<abbr>psv</abbr> <abbr>pst;sta</abbr> queen</details|folding></sentence>
                               - “The queen whom the king loved”</block></wordlist>
                               - Any noun can be modified by relative clauses, including pronouns and proper nouns.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>Xiku lu’i kimilli pi mihu</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>しく をい きみっえ ぴ みほ</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>しくをいきみっえぴみほ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>しく をい きみっえ ぴ みほ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>xiku</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lu’i</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kimilli</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>pi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>mihu</dictionary@x-tlb-hl>
-                              - <abbr>rel</abbr> love king <abbr>pst;sta</abbr> <abbr>3ani;int</abbr></details|folding>
+                              - <abbr>rel</abbr> love king <abbr>pst;sta</abbr> <abbr>3ani;int</abbr></details|folding></sentence>
                               - “The one who loved the king”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>Xiku lu’i kimilli pi Sa’imi</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>しく をい きみっえ ぴ さいみ</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>しくをいきみっえぴさいみ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>しく をい きみっえ ぴ さいみ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>xiku</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lu’i</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kimilli</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>pi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>Sa’imi</dictionary@x-tlb-hl>
-                              - <abbr>rel</abbr> love king <abbr>pst;sta</abbr> Caëmi</details|folding>
+                              - <abbr>rel</abbr> love king <abbr>pst;sta</abbr> Caëmi</details|folding></sentence>
                               - “Caëmi, who loved the king”</block></wordlist>
                               - <h3>Intransitives</h3>
                               - If the only argument of the relative verb is the modified noun, the auxiliary is appended to the verb, and the relativiser is dropped. This auxiliary is given a mid-tone.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>dissu’ahatira’u mulisa.</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>。でっすあはてらう むえさ。</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>。でっすあはてらうむえさ。</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>。でっすあはてらう むえさ。</tinellbian@x-tlb-hl>
                               - feel_happy-<abbr>prs;sta</abbr> fool
-                              - <dictionary@x-tlb-hl>dissu’ahatira’u</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>mulisa</dictionary@x-tlb-hl></details|folding>
+                              - <dictionary@x-tlb-hl>dissu’ahatira’u</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>mulisa</dictionary@x-tlb-hl></details|folding></sentence>
                               - “the happy fool”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>’ibibuna suma</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>いびぶな すま</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>いびぶなすま</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>いびぶな すま</tinellbian@x-tlb-hl>
                               - complain-<abbr>prs;hab</abbr> <abbr>1tra</abbr>
-                              - <dictionary@x-tlb-hl>’ibibuna</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>suma</dictionary@x-tlb-hl></details|folding>
+                              - <dictionary@x-tlb-hl>’ibibuna</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>suma</dictionary@x-tlb-hl></details|folding></sentence>
                               - “the occasionally complaining me”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>ka’ucani Ra’ani</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>かうやに らあに</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>かうやにらあに</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>かうやに らあに</tinellbian@x-tlb-hl>
                               - jump-<abbr>prs;dyn</abbr> Ryan
-                              - <dictionary@x-tlb-hl>ka’ucani</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>Ra’ani</dictionary@x-tlb-hl></details|folding>
+                              - <dictionary@x-tlb-hl>ka’ucani</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>Ra’ani</dictionary@x-tlb-hl></details|folding></sentence>
                               - “the jumping Ryan”</block></wordlist>
                               - Similar are intransitives utilising the case markers and other adpositions.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>kalukimilli nuhu.</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>。かをきみっえ ぬほ。</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>。かをきみっえぬほ。</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>。かをきみっえ ぬほ。</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>kalu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-kimilli</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nuhu</dictionary@x-tlb-hl>
-                              - <abbr>abl</abbr>-king folding_paper</details|folding>
+                              - <abbr>abl</abbr>-king folding_paper</details|folding></sentence>
                               - “the letter from the king”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>kul·lani nukki</transliteration@x-tlb-hl>.</summary|folding>
-                              - <tinellbian@x-tlb-hl>。くをわに ぬっき。</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>。くをわにぬっき。</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>。くをわに ぬっき。</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>ku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-lulani</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nukki</dictionary@x-tlb-hl>
-                              - <abbr>abl</abbr>-queen strawberry</details|folding>
+                              - <abbr>abl</abbr>-queen strawberry</details|folding></sentence>
                               - ”the strawberry for the queen“
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>di’i’uja pa</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>でいうぢ ぱ</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>でいうぢぱ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>でいうぢ ぱ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>di’i’uja</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>pa</dictionary@x-tlb-hl>
-                              - up-table <abbr>3ina;int</abbr></details|folding>
+                              - up-table <abbr>3ina;int</abbr></details|folding></sentence>
                               - “the thing atop the table”</block></wordlist>
                               - <h3>Transitives</h3>
                               - If the only arguments of the relative verb are the modified noun and a direct object, the verb is appended to the object, with or without the auxiliary, and the relativiser is dropped.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>xucipura cula</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>ずちぷら ゆわ</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>ずちぷらゆわ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>ずちぷら ゆわ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>xuci</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>pura</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>cula</dictionary@x-tlb-hl>
-                              - feather-change egg</details|folding>
+                              - feather-change egg</details|folding></sentence>
                               - “hatching egg”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>hafidasira’u kipu</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>はべだせらう きぷ</tinellbian@x-tlb-hl>
+                              - <tinellbian@x-tlb-hl>はべだせらうきぷ</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>はべだせらう きぷ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>hafi</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>dasi</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>ra’u</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kipu</dictionary@x-tlb-hl>
-                              - grass-eat-<abbr>prs;sta</abbr> ox</details|folding>
+                              - grass-eat-<abbr>prs;sta</abbr> ox</details|folding></sentence>
                               - “the grass-eating cow.”</block></wordlist>
                               title: High Lulani Relative Clauses - A Grammar of the Tinellbian Languages
                           date: '2025-10-25'
@@ -4324,30 +4389,35 @@ entries:
                           - <dictionary@x-tlb-hl>’i’issi</dictionary@x-tlb-hl>ru <tinellbian@x-tlb-hl>いいっせる</tinellbian@x-tlb-hl> <gloss>singing</gloss></block></wordlist>
                           - The genitive determiners, including <dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>げ</tinellbian@x-tlb-hl>, allow for (only) the subject of the verb to be mentioned.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>jannikiluburuqa nimalu</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>ぢっにきをもるげ にまを</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>ぢっにきをもるげにまを</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>ぢっにきをもるげ にまを</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>janni</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>kilubu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ru</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nimalu</dictionary@x-tlb-hl>
-                          - walk-<abbr>ger</abbr>-<abbr>gen</abbr> bear</details|folding>
+                          - walk-<abbr>ger</abbr>-<abbr>gen</abbr> bear</details|folding></sentence>
                           - “the bear’s walking”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>guqqirupahi</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>ぐっねるぱひ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>ぐっねるぱひ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>guqqi</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ru</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-pahi</dictionary@x-tlb-hl>
-                          - bad-<abbr>ger</abbr>-<abbr>1gen</abbr></details|folding>
+                          - bad-<abbr>ger</abbr>-<abbr>1gen</abbr></details|folding></sentence>
                           - “my being bad”</block></wordlist>
                           - This continues to apply in instances using argument promotion.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>dasilluruqa dasu</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>だせっをるげ だす</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>だせっをるげだす</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>だせっをるげ だす</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>dasi</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-illu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ru</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>dasu</dictionary@x-tlb-hl>
-                          - eat-<abbr>psv</abbr>-<abbr>ger</abbr>-<abbr>gen</abbr> meat</details|folding>
+                          - eat-<abbr>psv</abbr>-<abbr>ger</abbr>-<abbr>gen</abbr> meat</details|folding></sentence>
                           - “the eating of meat”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>sikukkarudisi</transliteration@x-tlb-hl></summary|folding>
                           - <tinellbian@x-tlb-hl>せくっかるでせ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>せくっかるでせ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>siku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-kka</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ru</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-disi</dictionary@x-tlb-hl>
-                          - die-<abbr>abv</abbr>-<abbr>ger</abbr>-<abbr>3ani;gen</abbr></details|folding>
+                          - die-<abbr>abv</abbr>-<abbr>ger</abbr>-<abbr>3ani;gen</abbr></details|folding></sentence>
                           - “his murdering of another”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>’usaxaruqa luna</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>うさざるげ をな</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>うさざるげをな</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>うさざるげ をな</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>’usa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-xa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ru</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>luna</dictionary@x-tlb-hl>
-                          - look-<abbr>dtv</abbr>-<abbr>ger</abbr>-<abbr>gen</abbr> moon</details|folding>
+                          - look-<abbr>dtv</abbr>-<abbr>ger</abbr>-<abbr>gen</abbr> moon</details|folding></sentence>
                           - “looking at the moon”</block></wordlist>
                           title: High Lulani Gerunds - A Grammar of the Tinellbian Languages
                         Matrix Clauses:
@@ -4473,38 +4543,45 @@ entries:
                           - <wordlist><block><dictionary@x-tlb-hl>faluki</dictionary@x-tlb-hl> (v) <tinellbian@x-tlb-hl>へをき</tinellbian@x-tlb-hl> <gloss>journey</gloss>
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>kukimilli</transliteration@x-tlb-hl> (ii-v)</summary|folding>
                           - <tinellbian@x-tlb-hl>くきみっえ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>くきみっえ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>ku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-kimilli</dictionary@x-tlb-hl>
-                          - <abbr>abl</abbr>-king</details|folding>
+                          - <abbr>abl</abbr>-king</details|folding></sentence>
                           - “to the king”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>diku’i’uja</transliteration@x-tlb-hl> (i-ii-v)</summary|folding>
                           - <tinellbian@x-tlb-hl>でくいうぢ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>でくいうぢ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>di</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>ku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-’i’uja</dictionary@x-tlb-hl>
-                          - up-<abbr>dat</abbr>-table
+                          - up-<abbr>dat</abbr>-table</sentence>
                           - </details|folding>“onto the table”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>harubijju nimalu </transliteration@x-tlb-hl>(i-iii v)</summary|folding>
-                          - <tinellbian@x-tlb-hl>はるびっよ にまを </tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>はるびっよにまを</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>はるびっよ にまを </tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>haru</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>bijju</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nimalu</dictionary@x-tlb-hl>
-                          - with-first bear</details|folding>
+                          - with-first bear</details|folding></sentence>
                           - “with the first bear”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>xiku dasi nukki na gusulumi</transliteration@x-tlb-hl> (iv v-vi)</summary|folding>
-                          - <tinellbian@x-tlb-hl>しく だせ ぬっき な ぐすをみ</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>しくだせぬっきなぐすをみ</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>しく だせ ぬっき な ぐすをみ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>xiku</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>dasi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nukki</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>na</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>gusu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-lumi</dictionary@x-tlb-hl>
-                          - <abbr>rel</abbr> eat strawberry <abbr>prs;hab</abbr> person-several</details|folding>
+                          - <abbr>rel</abbr> eat strawberry <abbr>prs;hab</abbr> person-several</details|folding></sentence>
                           - “several people who eat strawberries”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>kaluxiku kuluna ’usi na ’aba</transliteration@x-tlb-hl> (ii-iv v)</summary|folding>
-                          - <tinellbian@x-tlb-hl>かをしく くをな うせ な あば</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>かをしくくをなうせなあば</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>かをしく くをな うせ な あば</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>kalu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-xiku</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>ku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-luna</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’usi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>na</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’aba</dictionary@x-tlb-hl>
-                          - <abbr>abl</abbr>-<abbr>rel</abbr> <abbr>dat</abbr>-moon see <abbr>prs;hab</abbr> all</details|folding>
+                          - <abbr>abl</abbr>-<abbr>rel</abbr> <abbr>dat</abbr>-moon see <abbr>prs;hab</abbr> all</details|folding></sentence>
                           - “because of everyone who looks at the moon”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>’adira qikannihisupi xaʔu</transliteration@x-tlb-hl> (i-iii iv v)</summary|folding>
-                          - <tinellbian@x-tlb-hl>あでら ねかっにひすぴ ざっう</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>あでらねかっにひすぴざっう</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>あでら ねかっにひすぴ ざっう</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>’adi</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>ra</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>qikanni</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>hisu</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>pi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>xaʔu</dictionary@x-tlb-hl>
-                          - near-two dog-administer-<abbr>pst;sta</abbr> child</details|folding>
+                          - near-two dog-administer-<abbr>pst;sta</abbr> child</details|folding></sentence>
                           - “near the two children who had looked after dogs”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>julliga <highlight>nuraqixa kasataqa</highlight> ’ara</transliteration@x-tlb-hl> (iv v-vii-viii)</summary|folding>
-                          - <tinellbian@x-tlb-hl>よっえが ぬらねざ かさたげ あら</tinellbian@x-tlb-hl>
+                          - <tinellbian@x-tlb-hl>よっえがぬらねざかさたげあら</tinellbian@x-tlb-hl>
+                          - <sentence><tinellbian@x-tlb-hl>よっえが ぬらねざ かさたげ あら</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>julliga</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nura</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>qixa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kasa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ta</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’ara</dictionary@x-tlb-hl>
-                          - mother leave-<abbr>pst;dyn</abbr> man-and-<abbr>gen</abbr> face</details|folding>
+                          - mother leave-<abbr>pst;dyn</abbr> man-and-<abbr>gen</abbr> face</details|folding></sentence>
                           - the faces of the mothers <highlight>and the men who left</highlight>.</block></wordlist>
                           title: High Lulani Noun Phrases - A Grammar of the Tinellbian Languages
                       date: '2025-02-18'
