@@ -67,7 +67,6 @@ code:
 columns:
   type: div
   pipe: ''
-components: ol
 default:
   props:
     font: Calibri
@@ -184,6 +183,7 @@ highlight:
   props:
     background: yellow
   type: span
+hyphen-bullets: ul
 i:
   key: i
   props:
@@ -270,10 +270,10 @@ paragraph:
   start: <p>
   type: div
   cat: interlinear
-particles: ul
 portrait:
   type: div
   cat: layout
+roman-numerals: ol
 script:
   props:
     background: '#cc3'

@@ -1675,11 +1675,11 @@ entries:
                           text:
                           - <h1>Particles</h1>
                           - 'There are very few particles. These are simply words that do not fit neatly into any other category. This includes:'
-                          - <particles><internal@x-tlb-hl>interjections</internal@x-tlb-hl>,
+                          - <hyphen-bullets><internal@x-tlb-hl>interjections</internal@x-tlb-hl>,
                           - <internal@x-tlb-hl>numbers</internal@x-tlb-hl> and mathematical operations,
                           - pronouns of the <internal@x-tlb-hl>alienable genitive</internal@x-tlb-hl>,
                           - <internal@x-tlb-hl>content</internal@x-tlb-hl> and <internal@x-tlb-hl>relative clause</internal@x-tlb-hl> introductory markers, and
-                          - the <internal@x-tlb-hl>superlative</internal@x-tlb-hl> marker.</particles>
+                          - the <internal@x-tlb-hl>superlative</internal@x-tlb-hl> marker.</hyphen-bullets>
                           title: High Lulani Particles - A Grammar of the Tinellbian Languages
                         Suffixes:
                           children:
@@ -4526,26 +4526,26 @@ entries:
                           - As can be seen, the only time the transitive case is used for the subject of a clause is in transitive (as well as copular) sentences using dynamic or iterative auxiliaries.
                           title: High Lulani Matrix Clauses - A Grammar of the Tinellbian Languages
                         Noun Phrases:
-                          date: '2025-03-27'
-                          position: '16.13'
+                          date: '2026-11-28'
+                          position: '3.4'
                           text:
                           - <h1>Noun Phrases</h1>
                           - 'The full noun phrase is made up of these components in the following order:'
-                          - <components>adposition-
+                          - <roman-numerals>adposition-
                           - case marker-
                           - number
                           - relative clause
                           - <highlight>main noun</highlight>
                           - -determiner
                           - -conjunction
-                          - -genitive marker</components>
+                          - -genitive marker</roman-numerals>
                           - 'The highlighted component denotes the only one that is compulsory, <gloss>i.e.</gloss>: the main noun itself. The hyphens represent the lack of a word space in both the Tinellbian script and the transcription.'
                           - <wordlist><block><dictionary@x-tlb-hl>faluki</dictionary@x-tlb-hl> (v) <tinellbian@x-tlb-hl>へをき</tinellbian@x-tlb-hl> <gloss>journey</gloss>
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>kukimilli</transliteration@x-tlb-hl> (ii-v)</summary|folding>
                           - <tinellbian@x-tlb-hl>くきみっえ</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>くきみっえ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>ku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-kimilli</dictionary@x-tlb-hl>
-                          - <abbr>abl</abbr>-king</details|folding></sentence>
+                          - <abbr>abl</abbr>-king</sentence></details|folding>
                           - “to the king”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>diku’i’uja</transliteration@x-tlb-hl> (i-ii-v)</summary|folding>
                           - <tinellbian@x-tlb-hl>でくいうぢ</tinellbian@x-tlb-hl>
@@ -4557,31 +4557,31 @@ entries:
                           - <tinellbian@x-tlb-hl>はるびっよにまを</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>はるびっよ にまを </tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>haru</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>bijju</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nimalu</dictionary@x-tlb-hl>
-                          - with-first bear</details|folding></sentence>
+                          - with-first bear</sentence></details|folding>
                           - “with the first bear”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>xiku dasi nukki na gusulumi</transliteration@x-tlb-hl> (iv v-vi)</summary|folding>
                           - <tinellbian@x-tlb-hl>しくだせぬっきなぐすをみ</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>しく だせ ぬっき な ぐすをみ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>xiku</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>dasi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nukki</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>na</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>gusu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-lumi</dictionary@x-tlb-hl>
-                          - <abbr>rel</abbr> eat strawberry <abbr>prs;hab</abbr> person-several</details|folding></sentence>
+                          - <abbr>rel</abbr> eat strawberry <abbr>prs;hab</abbr> person-several</sentence></details|folding>
                           - “several people who eat strawberries”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>kaluxiku kuluna ’usi na ’aba</transliteration@x-tlb-hl> (ii-iv v)</summary|folding>
                           - <tinellbian@x-tlb-hl>かをしくくをなうせなあば</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>かをしく くをな うせ な あば</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>kalu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-xiku</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>ku</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-luna</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’usi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>na</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’aba</dictionary@x-tlb-hl>
-                          - <abbr>abl</abbr>-<abbr>rel</abbr> <abbr>dat</abbr>-moon see <abbr>prs;hab</abbr> all</details|folding></sentence>
+                          - <abbr>abl</abbr>-<abbr>rel</abbr> <abbr>dat</abbr>-moon see <abbr>prs;hab</abbr> all</sentence></details|folding>
                           - “because of everyone who looks at the moon”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>’adira qikannihisupi xaʔu</transliteration@x-tlb-hl> (i-iii iv v)</summary|folding>
                           - <tinellbian@x-tlb-hl>あでらねかっにひすぴざっう</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>あでら ねかっにひすぴ ざっう</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>’adi</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>ra</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>qikanni</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>hisu</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>pi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>xaʔu</dictionary@x-tlb-hl>
-                          - near-two dog-administer-<abbr>pst;sta</abbr> child</details|folding></sentence>
+                          - near-two dog-administer-<abbr>pst;sta</abbr> child</sentence></details|folding>
                           - “near the two children who had looked after dogs”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>julliga <highlight>nuraqixa kasataqa</highlight> ’ara</transliteration@x-tlb-hl> (iv v-vii-viii)</summary|folding>
                           - <tinellbian@x-tlb-hl>よっえがぬらねざかさたげあら</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>よっえが ぬらねざ かさたげ あら</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>julliga</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>nura</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>qixa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>kasa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ta</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’ara</dictionary@x-tlb-hl>
-                          - mother leave-<abbr>pst;dyn</abbr> man-and-<abbr>gen</abbr> face</details|folding></sentence>
+                          - mother leave-<abbr>pst;dyn</abbr> man-and-<abbr>gen</abbr> face</sentence></details|folding>
                           - the faces of the mothers <highlight>and the men who left</highlight>.</block></wordlist>
                           title: High Lulani Noun Phrases - A Grammar of the Tinellbian Languages
                       date: '2025-02-18'

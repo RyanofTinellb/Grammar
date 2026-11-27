@@ -75,12 +75,12 @@ main p {
     margin-block-start: 1lh;
 }
 
-main ol.components {
+main ol.roman-numerals {
     margin-inline-start: 10%;
     list-style: lower-roman;
 }
 
-main ul.particles {
+main ul.hyphen-bullets {
     margin-inline-start: 10%;
     line-height: 1.9;
     list-style: "-    ";
