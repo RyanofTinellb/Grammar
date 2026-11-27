@@ -7,7 +7,7 @@ entries:
   - Lulani
   - High
   - Morphology
-  - Nouns
+  - Deixis
 files: c:\users\ryan\tinellbianlanguages\!smeagol\files.yml
 imes:
   autocorrect: c:\users\ryan\tinellbianlanguages\grammar\data\assets\autocorrect.ime
@@ -23,7 +23,6 @@ links:
   internal: c:\users\ryan\tinellbianlanguages\grammar\data\assets\internal-links.glk
   glossary: c:\users\ryan\tinellbianlanguages\grammar\data\assets\glossary.glk
   lang: c:\users\ryan\tinellbianlanguages\www\data\assets\languages.yml
-  season: c:\users\ryan\tinellbianlanguages\grammar\data\assets\seasons.glk
 locations:
   directory: c:\users\ryan\tinellbianlanguages\grammar
   page404: c:\users\ryan\tinellbianlanguages\grammar\404.html

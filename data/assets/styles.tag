@@ -13,7 +13,8 @@ abbr:
     size: 70
   rank: -50
   type: span
-abternal-link:
+  cat: format
+abternal:
   key: Alt-a
   param:
     string: $link$|$text$
@@ -23,10 +24,12 @@ abternal-link:
     colour: '#33c'
   type: anchor
 b:
+  cat: format
   key: b
   props:
     bold: true
 block:
+  cat: wordlist
   key: Alt-b
   pipe: ''
   prequel: <li>
@@ -36,11 +39,13 @@ block:
   rank: 90
   type: ul
 button:
+  cat: form
   open: <button onclick="
   pipe: '">'
   props:
     background: '#ffd'
 checkbox:
+  cat: form
   close: '" />'
   end: ''
   open: <input type="checkbox" id="
@@ -49,6 +54,7 @@ checkbox:
     background: '#fc6'
   start: ''
 cite:
+  cat: format
   keys:
     'off': Return
     'on': Alt-c
@@ -74,6 +80,7 @@ desktop:
     background: '#ff33ff'
   rank: 150
   type: div
+  cat: layout
 details|example:
   key: Alt-E
   pipe: '&NoBreak;'
@@ -113,13 +120,8 @@ div-id:
   props:
     background: '#f6c'
   type: line
-english: div
+  cat: div
 external:
-  props:
-    colour: blue
-    underline: true
-  type: anchor
-external-link:
   key: Alt-e
   param:
     string: $lookup$|$node$
@@ -134,7 +136,6 @@ gloss:
   props:
     italics: true
   type: span
-glossing: div
 h1:
   type: heading
   keys:
@@ -179,20 +180,6 @@ h5:
     size: 90
     left: 120
   type: heading
-heading-link:
-  close: </a></h2>
-  language: true
-  open: <h2><a
-  param:
-    string: href="$link$"|$node$
-    link: $lookup$
-    category: internal
-  pipe: '>'
-  props:
-    bold: true
-    colour: '#3366cc'
-    underline: true
-  type: heading
 highlight:
   props:
     background: yellow
@@ -209,26 +196,23 @@ image:
     category: external
   props:
     background: '#9f9'
+  cat: figure
 interlinear:
+  cat: interlinear
   end: ''
   start: ''
   type: div
 internal:
-  props:
-    colour: blue
-    underline: true
-  type: anchor
-internal-link:
   language: true
   param:
     string: $link$|$node$
     link: $grammar(lookup)$
     category: internal
   props:
-    colour: '#000099'
+    colour: blue
     underline: true
-  type: anchor
   key: Alt-I
+  type: anchor
 internal-script:
   close: '></script>'
   end: '"'
@@ -237,6 +221,7 @@ internal-script:
     background: '#cf6'
   start: '"'
   type: block
+  cat: script
 ipa:
   keys:
     'off': Return
@@ -247,10 +232,16 @@ ipa:
     ime: ipa
   type: span
 label:
+  cat: form
   props:
     colour: '#09f'
-landscape: div
+landscape:
+  type: div
+  cat: layout
 left-columns: div
+literal:
+  type: div
+  cat: interlinear
 message:
   props:
     colour: red
@@ -260,6 +251,7 @@ mobile:
     background: '#ffff33'
   rank: 150
   type: div
+  cat: layout
 multiline:
   pipe: <br>
   rank: -100
@@ -277,19 +269,15 @@ paragraph:
   rank: 150
   start: <p>
   type: div
+  cat: interlinear
 particles: ul
-portrait: div
+portrait:
+  type: div
+  cat: layout
 script:
   props:
     background: '#cc3'
   type: line
-season:
-  close: </dfn>
-  open: <dfn class="season" title="
-  param:
-    string: $lookup$|$node$
-    category: season
-  pipe: '">'
 sentence:
   props:
     left: 50
@@ -302,15 +290,11 @@ sentence:
   end: </div>
   close: </div>
   pipe: '&NoBreak;'
-sentence-list:
-  props:
-    left: 5
-  type: div
 stars:
+  start: <p>
   end: </p>
   props:
     justify: right
-  start: <p>
   type: div
 strong:
   props:
@@ -340,18 +324,23 @@ table|numbers:
   props:
     background: '#c9f'
 tbody:
+  cat: table
   props:
     background: '#99f'
   type: block
 textarea-id:
+  cat: form
   close: </textarea>
   open: <textarea id="
   pipe: '">'
   props:
     background: '#ff9'
   type: line
-textarea-text: blank
+textarea-text:
+  type: blank
+  cat: form
 thead:
+  cat: table
   props:
     background: '#66f'
   type: block
@@ -365,7 +354,6 @@ tinellbian:
     font: tinellbian
     ime: tinellbian
   type: span
-transcription: div
 transliteration:
   keys:
     'off': Return
@@ -391,3 +379,4 @@ wordlist:
   props:
     background: '#ffc'
   type: ul
+  cat: wordlist
