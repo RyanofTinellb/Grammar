@@ -120,6 +120,13 @@ div-id:
     background: '#f6c'
   type: line
   cat: div
+dl:
+  cat: list
+  start: <dt>
+  end: </dd>
+  pipe: </dt><dd>
+  props:
+    background: '#ccccdd'
 external:
   key: Alt-e
   param:
@@ -242,6 +249,11 @@ left-columns: div
 literal:
   type: div
   cat: interlinear
+  keys:
+    'on': l
+    'off': Return
+  props:
+    italics: true
 message:
   props:
     colour: red

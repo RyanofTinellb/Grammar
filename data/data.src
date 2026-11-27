@@ -1431,8 +1431,8 @@ entries:
                         Nouns:
                           children:
                             Adverbs:
-                              date: '2025-10-26'
-                              position: '71.45'
+                              date: '2026-11-28'
+                              position: '100.6'
                               text:
                               - <h1>Adverbs</h1>
                               - 'A closed subset of nouns can have an adverbial function. These adverbs can be used either as a verbal suffix or independently to describe the entire utterance. See also: <internal@x-tlb-hl>Adverbial Clauses</internal@x-tlb-hl>.'
@@ -1518,30 +1518,27 @@ entries:
                               - <dictionary@x-tlb-hl>hamitirita</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>はみてりた</tinellbian@x-tlb-hl> <gloss>always</gloss></block></wordlist>
                               - Numbers can be suffixed to denote other times.
                               - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>musahha</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>むさっは</tinellbian@x-tlb-hl>
                               - <sentence><tinellbian@x-tlb-hl>むさっは</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>musa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-hha</dictionary@x-tlb-hl>
                               - day-zero</sentence>
-                              - 'lit: “0-day”</details|folding>'
+                              - <literal>0-day</literal></details|folding>
                               - “yesterday”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>musara</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>むさら</tinellbian@x-tlb-hl>
                               - <sentence><tinellbian@x-tlb-hl>むさら</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>musa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-ra</dictionary@x-tlb-hl>
                               - day-two</sentence>
-                              - 'lit: “2-day”</details|folding>'
+                              - <literal>2-day</literal></details|folding>
                               - “tomorrow”
                               - <details|folding><summary|folding><transliteration@x-tlb-hl>larumu</transliteration@x-tlb-hl></summary|folding>
-                              - <tinellbian@x-tlb-hl>わるむ</tinellbian@x-tlb-hl>
                               - <sentence><tinellbian@x-tlb-hl>わるむ</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>laru</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>mu</dictionary@x-tlb-hl>
                               - year-minus_one</sentence>
-                              - 'lit.: “<overline>1</overline>-year”</details|folding>'
+                              - <literal><overline>1</overline>-year</literal></details|folding>
                               - “two years ago”</block></wordlist>
                               - "\t"
                               title: High Lulani Adverbs - A Grammar of the Tinellbian Languages
-                          date: '2026-11-27'
-                          position: '79.18'
+                          date: '2026-11-28'
+                          position: '69.0'
                           text:
                           - <h1>Nouns</h1>
                           - Common and proper nouns are open classes; the pronouns are closed. Nouns are classified according to four criteria. Wordlists on this page show examples of each type.
@@ -1562,7 +1559,7 @@ entries:
                           - <dictionary@x-tlb-hl>Tinalli</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>てなっえ</tinellbian@x-tlb-hl> <gloss>Tinellb</gloss> (name of a universe)
                           - <dictionary@x-tlb-hl>ʔirri’a</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>いっりあ</tinellbian@x-tlb-hl> <gloss>Irìa</gloss> (name of a city)
                           - <dictionary@x-tlb-hl>Lulani</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>をわに</tinellbian@x-tlb-hl> <gloss>Lulani</gloss> (name of a language)
-                          - <dictionary@x-tlb-hl>Xucipura.Cula</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>ずちぷら、ゆわ</tinellbian@x-tlb-hl> <gloss>The Crackled Egg</gloss> (name of a story)</block></wordlist>
+                          - <dictionary@x-tlb-hl>Xucipura Cula</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>ずちぷら、ゆわ</tinellbian@x-tlb-hl> <gloss>The Crackled Egg</gloss> (name of a story)</block></wordlist>
                           - <h3>Pronoun</h3>
                           - Pronouns are used to refer to a known noun or noun phrase. Full information can be found in the section on <internal@x-tlb-hl>deixis</internal@x-tlb-hl>.
                           - <wordlist><block><dictionary@x-tlb-hl>su’a</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>すあ</tinellbian@x-tlb-hl> <gloss>them</gloss>
@@ -1581,39 +1578,33 @@ entries:
                           - <h3>Compound</h3>
                           - The first part of a compound noun must be a noun, and the subsequent parts specify the meaning of that noun. These parts can be nouns or verbs. The whole noun is usually written without spaces. The syllabification and stress of nonce words are determined on a stem-by-stem basis. However, a compound in common use will start being treated whole.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>jifiru’inulli</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>じべるいぬっえ</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>じべるいぬっえ</tinellbian@x-tlb-hl>
-                          - <dictionary@x-tlb-hl>jifiru’i</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>nulli</dictionary@x-tlb-hl>
+                          - <dictionary@x-tlb-hl>jifiru’i</dictionary@x-tlb-hl> + <dictionary@x-tlb-hl>nulli</dictionary@x-tlb-hl>
                           - lake-mountain</sentence></details|folding>
                           - “mountain lake”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>xu’abaju</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>ずあばよ</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>ずあばよ</tinellbian@x-tlb-hl>
-                          - <dictionary@x-tlb-hl>xu’a</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>baju</dictionary@x-tlb-hl>
+                          - <dictionary@x-tlb-hl>xu’a</dictionary@x-tlb-hl> + <dictionary@x-tlb-hl>baju</dictionary@x-tlb-hl>
                           - bird-blue</sentence></details|folding>
                           - “bluebird”</block></wordlist>
                           - <h3>Derived</h3>
                           - These nouns are derived from stem or compound nouns, or from other parts of speech, by means of <internal@x-tlb-hl>suffixes</internal@x-tlb-hl>.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>dasada</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>ださだ</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>ださだ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>dasa</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-da</dictionary@x-tlb-hl>
                           - passion-<abbr>neg</abbr></sentence></details|folding>
                           - “anger”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>lannuhu</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>わっぬほ</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>わっぬほ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>lannu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-hu</dictionary@x-tlb-hl>
                           - protein-outwards</sentence></details|folding>
                           - “stomach”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>’aggami</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>あっがみ</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>あっがみ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>’agga</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-mi</dictionary@x-tlb-hl>
                           - law-giver</sentence></details|folding>
                           - “police officer”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>sinnadi</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>せっなで</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>せっなで</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>sinna</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-di</dictionary@x-tlb-hl>
                           - story-<abbr>nmn</abbr></sentence></details|folding>
@@ -2020,15 +2011,16 @@ entries:
                               - <dictionary@x-tlb-hl>ma</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>ま</tinellbian@x-tlb-hl> <gloss>to consider</gloss></block></wordlist>
                               title: High Lulani Ambitransitive Verbs - A Grammar of the Tinellbian Languages
                             Intransitive:
-                              date: '2025-10-23'
-                              position: '90.28'
+                              date: '2026-11-28'
+                              position: '4.10'
                               text:
                               - <h1>Intransitive</h1>
                               - Intransitive verbs are monovalent. For the archetypal intransitives, the verbal patient is the <strong>subject</strong>.
                               - <details|example><summary|folding><transliteration@x-tlb-hl>Badiri ru cura</transliteration@x-tlb-hl>.</summary|folding>
                               - <tinellbian@x-tlb-hl>。ばでり る ゆら。</tinellbian@x-tlb-hl>
+                              - <sentence><tinellbian@x-tlb-hl>。ばでり る ゆら。</tinellbian@x-tlb-hl>
                               - <dictionary@x-tlb-hl>badiri</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>ru</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>cura</dictionary@x-tlb-hl>.
-                              - world <abbr>prs;gno</abbr> change.</details|example>
+                              - world <abbr>prs;gno</abbr> change.</sentence></details|example>
                               - “The world is always changing.”
                               - <wordlist><block><dictionary@x-tlb-hl>cura</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>ゆら</tinellbian@x-tlb-hl> <gloss>to change; to be different</gloss>
                               - <dictionary@x-tlb-hl>huba</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>ほば</tinellbian@x-tlb-hl> <gloss>to breathe; to be alive</gloss>
@@ -2277,8 +2269,8 @@ entries:
                               - <dictionary@x-tlb-hl>naqa</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>なげ</tinellbian@x-tlb-hl> <gloss>to need</gloss>
                               - <dictionary@x-tlb-hl>tapu</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>たぷ</tinellbian@x-tlb-hl> <gloss>to look forward to; to enjoy</gloss></block></wordlist>
                               title: High Lulani Transitive Verbs - A Grammar of the Tinellbian Languages
-                          date: '2025-10-04'
-                          position: '4.140'
+                          date: '2026-11-28'
+                          position: '15.3'
                           text:
                           - <h1>Verbs</h1>
                           - A verb is a necessary part of any sentence, except when making <internal@x-tlb-hl>copular sentences</internal@x-tlb-hl>. Verbs can be categorised on the basis of how many elements compose them.
@@ -2293,22 +2285,19 @@ entries:
                           - <h2>Compound Verbs</h2>
                           - In order to extend or specify meaning,  verbs can be compounded much as a noun can. Compound verbs are, however, much more common than compound nouns, to make up for the relative lack of stem verbs.
                           - <wordlist><block><details|folding><summary|folding><transliteration@x-tlb-hl>’isinna</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>いせっな</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>いせっな</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>’i</dictionary@x-tlb-hl> + <dictionary@x-tlb-hl>sinna</dictionary@x-tlb-hl>
-                          - say-story</details|folding></sentence>
+                          - say-story</sentence></details|folding>
                           - “to tell a story”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>dissu’ahati</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>でっすあはて</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>でっすあはて</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>dissu</dictionary@x-tlb-hl> + <dictionary@x-tlb-hl>’ahati</dictionary@x-tlb-hl>
-                          - feel-happiness</details|folding></sentence>
+                          - feel-happiness</sentence></details|folding>
                           - “to be happy”
                           - <details|folding><summary|folding><transliteration@x-tlb-hl>pamila</transliteration@x-tlb-hl></summary|folding>
-                          - <tinellbian@x-tlb-hl>ぱみわ</tinellbian@x-tlb-hl>
                           - <sentence><tinellbian@x-tlb-hl>ぱみわ</tinellbian@x-tlb-hl>
                           - <dictionary@x-tlb-hl>pa</dictionary@x-tlb-hl> + <dictionary@x-tlb-hl>mila</dictionary@x-tlb-hl>
-                          - think-surroundings</details|folding></sentence>
+                          - think-surroundings</sentence></details|folding>
                           - “to be conscious”</block></wordlist>
                           title: High Lulani Verbs - A Grammar of the Tinellbian Languages
                       date: '2024-05-11'
@@ -2320,8 +2309,8 @@ entries:
                     Orthography:
                       children:
                         Spelling Syllabary:
-                          date: '2025-10-16'
-                          position: '70.18'
+                          date: '2026-11-28'
+                          position: '26.13'
                           text:
                           - <h1>Spelling Syllabary</h1>
                           - There is a spelling syllabary, used for transmitting words across potentially noisy communication channels, such as telephone lines. It is also used for communicaing in situations where every syllable is important, such as giving names. Each syllable corresponds to a disyllabic word, which begins with the same consonant and ends with its vowel. The geminate symbol is represented by the word <dictionary@x-tlb-hl>faʔa</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>へっあ</tinellbian@x-tlb-hl> <gloss>language</gloss>.
@@ -2343,7 +2332,7 @@ entries:
                           - ' sa: <dictionary@x-tlb-hl>sinna</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>せっな</tinellbian@x-tlb-hl> | <gloss>story</gloss> | si: <dictionary@x-tlb-hl>sutti</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>すって</tinellbian@x-tlb-hl> | <gloss>fear</gloss> | su: <dictionary@x-tlb-hl>silu</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>せを</tinellbian@x-tlb-hl> | <gloss>spouse</gloss>'
                           - ' xa: <dictionary@x-tlb-hl>xima</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>しま</tinellbian@x-tlb-hl> | <gloss>morning</gloss> | xi: <dictionary@x-tlb-hl>xalli</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>ざっえ</tinellbian@x-tlb-hl> | <gloss>spouse </gloss> | xu: <dictionary@x-tlb-hl>xaʔu</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>ざっう</tinellbian@x-tlb-hl> | <gloss>child</gloss>'
                           - ' ha: <dictionary@x-tlb-hl>hafa</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>はへ</tinellbian@x-tlb-hl> | <gloss>race</gloss> | hi: <dictionary@x-tlb-hl>huri</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>ほり</tinellbian@x-tlb-hl> | <gloss>ocean</gloss> | hu: <dictionary@x-tlb-hl>halu</dictionary@x-tlb-hl> | <tinellbian@x-tlb-hl>はを</tinellbian@x-tlb-hl> | <gloss>algorithm</gloss></table|numbers></desktop>'
-                          - '<mobile> ’a: <dictionary@x-tlb-hl>’ara</dictionary@x-tlb-hl> <gloss>face</gloss>'
+                          - '<mobile><ul> ’a: <dictionary@x-tlb-hl>’ara</dictionary@x-tlb-hl> <gloss>face</gloss>'
                           - ' pa: <dictionary@x-tlb-hl>pacca</dictionary@x-tlb-hl> <gloss>number</gloss>'
                           - ' ba: <dictionary@x-tlb-hl>bitta</dictionary@x-tlb-hl> <gloss>time</gloss>'
                           - ' ta: <dictionary@x-tlb-hl>tila</dictionary@x-tlb-hl> <gloss>shell</gloss>'
@@ -2396,7 +2385,7 @@ entries:
                           - ' fu: <dictionary@x-tlb-hl>famu</dictionary@x-tlb-hl> <gloss>completely</gloss>'
                           - ' su: <dictionary@x-tlb-hl>silu</dictionary@x-tlb-hl> <gloss>spouse</gloss>'
                           - ' xu: <dictionary@x-tlb-hl>xaʔu</dictionary@x-tlb-hl> <gloss>child</gloss>'
-                          - ' hu: <dictionary@x-tlb-hl>halu</dictionary@x-tlb-hl> <gloss>algorithm</gloss></mobile>'
+                          - ' hu: <dictionary@x-tlb-hl>halu</dictionary@x-tlb-hl> <gloss>algorithm</gloss></ul></mobile>'
                           title: High Lulani Spelling Syllabary - A Grammar of the Tinellbian Languages
                         Tactile Syllabary:
                           date: '2024-05-25'
@@ -2434,8 +2423,8 @@ entries:
                           - h h | ⠂ | ⠆ | ⠦</table></mobile>
                           - Dot 5 (⠐) by itself is the geminate. Word separation is shown by (⠀) an empty space, clause separation by (⠤) the comma, and sentence separation by (⠔) the period. Numbers are prefixed with (⠨) the number sign, and the first syllable of each number is used.
                           title: High Lulani Tactile Syllabary - A Grammar of the Tinellbian Languages
-                      date: '2025-10-26'
-                      position: '40.82'
+                      date: '2026-11-28'
+                      position: '25.18'
                       text:
                       - <h1>Orthography</h1>
                       - As well as the syllabary for most written use, there are also special-use syllabaries. One of these encodes more redundancy for use with noisy channels. The other is a non-visual written code for blind and other visually impaired users.
@@ -4769,13 +4758,12 @@ entries:
           position: '1.0'
           text: []
           title: ''
-      date: '2025-03-27'
-      position: '4.197'
+      date: '2026-11-28'
+      position: '3.39'
       text:
       - <h1>A Grammar of the Tinellbian Languages</h1>
       - This reference guide is for the Tinellbian languages that descend from High Lulani. Lulani and its descendants were taken into each of the Ptokan worlds by the guozu.
-      - High Lulani
-      - <tinellbian@x-tlb-hl>をわに</tinellbian@x-tlb-hl> Created by Queen Loren on Ptoko.
+      - <dl>High Lulani|<tinellbian@x-tlb-hl>をわに</tinellbian@x-tlb-hl> Created by Queen Loren on Ptoko.</dl>
       - I have been interested in language and linguistics since at least the age of 10. I remember making up words when I was quite young. In fact, the High Lulani word <dictionary@x-tlb-hl>mica</dictionary@x-tlb-hl> <tinellbian@x-tlb-hl>みや</tinellbian@x-tlb-hl> <gloss>hello</gloss> dates from that time.
       - When I decided to write a novel, a constructed language (conlang) was an obvious prospect for inclusion in the background information.
       - The Tinellbian languages are a range of constructed languages, as befits the constructed universe of Tinellb. In that world, the ancestor language was created by Queen Loren of the Ptokonoi, and then evolved naturally as different groups of people moved through space, time and reality.

@@ -1,0 +1,1 @@
+Array.from(document.getElementsByTagName('details')).forEach(x => x.open = true);

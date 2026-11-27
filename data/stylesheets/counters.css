@@ -1,67 +1,62 @@
 body {
-    counter-reset: h2 h3 h4 h5 h6 h7 h8;
-    counter-increment: h2;
-}
-
-h1, h2, h3, h4, h5, h6, h6 {
-    color: inherit;
-    background-color: inherit;
+    counter-reset: h1 h2 h3 h4 h5 h6 h7;
 }
 
 h2 {
-    counter-reset: h3 h4 h5 h6 h7 h8;
-    counter-increment: h2;
+    counter-increment: h1;
+    counter-reset: h2 h3 h4 h5 h6 h7;
+}
 
-    &::before {
-        content: "Book " counter(h4, upper-roman) ": "
-    }
+h2::before {
+    content: 'Volume ' counter(h1, upper-roman) ': ';
 }
 
 h3 {
-    counter-reset: h4 h5 h6 h7 h8;
-    counter-increment: h3;
+    counter-increment: h2;
+    counter-reset: h3 h4 h5 h6 h7;
+}
 
-    &::before {
-        content: "Section " counter(h3, upper-roman) ": "
-    }
+h3::before {
+    content: 'Book ' counter(h2) ': '
 }
 
 h4 {
-    counter-reset: h5 h6 h7 h8;
-    counter-increment: h4;
-
-    &::before {
-        content: "Chapter " counter(h4, upper-roman) ": ";
-    }
+    counter-increment: h3;
+    counter-reset: h4 h5 h6 h7;
 }
+
+h4::before {
+    content: 'Section ' counter(h3) ': '
+}
+
 h5 {
-    counter-reset: h6 h7 h8;
-    counter-increment: h5;
-
-    &::before {
-        content: counter(h5) ". " ;
-    }
+    counter-increment: h4;
+    counter-reset: h5 h6 h7;
 }
+
+h5::before {
+    content: 'Chapter ' counter(h4) ': '
+}
+
 h6.h6 {
-    counter-reset: h7 h8;
-    counter-increment: h6;
-
-    &::before {
-        content: counter(h5) "." counter(h6) ". " ;
-    }
+    counter-increment: h5;
+    counter-reset: h6 h7;
 }
+
+h6.h6::before {
+    content: counter(h4) '.' counter(h5) ' '
+}
+
 h6.h7 {
-    counter-reset: h8;
-    counter-increment: h7;
-
-    &::before {
-        content: counter(h5) "." counter(h6) "." counter(h7) ". " ;
-    }
+    counter-increment: h6;
+    counter-reset: h7;
 }
-h6.h8 {
-    counter-increment: h8;
 
-    &::before {
-        content: counter(h5) "." counter(h6) "." counter(h7) "." counter(h8) ". " ;
-    }
+h6.h7::before {
+    content: counter(h4) '.' counter(h5) '.' counter(h6) ' '
 }
+
+/* 
+p, dt, textarea, table, hr, details, ol, ul, dd {
+    display: none;
+} */

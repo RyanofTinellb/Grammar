@@ -6,8 +6,9 @@ entries:
   - Languages
   - Lulani
   - High
-  - Syntax
-  - Noun Phrases
+  - Morphology
+  - Nouns
+  - Adverbs
 files: c:\users\ryan\tinellbianlanguages\!smeagol\files.yml
 imes:
   autocorrect: c:\users\ryan\tinellbianlanguages\grammar\data\assets\autocorrect.ime
