@@ -87,7 +87,7 @@ main ul.particles {
 }
 
 main table {
-    margin-inline-start: 5%;
+    margin-inline-start: clamp(0em, 5%, 1em);
     margin-block: 2em;
 }
 
