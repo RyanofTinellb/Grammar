@@ -99,10 +99,13 @@ main table th {
 main .columns {
     display: flex;
     flex-flow: row wrap;
+    flex-wrap: nowrap;
+    justify-content: space-around;
 }
 
 main .columns table {
-    margin-inline: 1rem;
+    margin-inline: 0;
+    max-width: calc(30ch * sibling-count());
 
 }
 
