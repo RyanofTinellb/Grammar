@@ -2759,8 +2759,8 @@ entries:
                       title: High Lulani Phonology - A Grammar of the Tinellbian Languages
                     Sample Text:
                       children: {}
-                      date: '2026-11-26'
-                      position: '1073.78'
+                      date: '2026-11-29'
+                      position: '655.14'
                       text:
                       - <h1>Sample Text</h1>
                       - This comes from an early draft of <cite><abternal>Prelude</abternal></cite>, the first chapter of <cite><abternal>The Crackled Egg</abternal></cite>, from <cite><abternal>The Coelacanth Quartet</abternal></cite>
@@ -2835,8 +2835,8 @@ entries:
                       - <sentence><tinellbian@x-tlb-hl>でせっなむか</tinellbian@x-tlb-hl>
                       - <dictionary@x-tlb-hl>disinnamuka</dictionary@x-tlb-hl>
                       - prologue</sentence>
-                      - That which is above the story
-                      - </details|folding>Prelude</paragraph>
+                      - That which is above the story</details|folding>
+                      - Prelude</paragraph>
                       - <paragraph><details|folding><summary|folding><transliteration@x-tlb-hl>Kurila cani pamila matta naru, ’ala qira’ataqa nigup·pi jagaru pamana.</transliteration@x-tlb-hl></summary|folding>
                       - <tinellbian@x-tlb-hl>。くりわやにぱみわまったなる、あわねらあたげにぐぴぴぢがるぱまな。</tinellbian@x-tlb-hl>
                       - <sentence><tinellbian@x-tlb-hl>。くりわ やに ぱみわ まった なる、 あわ ねらあたげ にぐぴぴ ぢがる ぱまな。</tinellbian@x-tlb-hl>
@@ -3416,7 +3416,7 @@ entries:
                       - <sentence><tinellbian@x-tlb-hl>。ひすばたぱっせ わぬ せあばっさ、 ぴあど いほちっを。</tinellbian@x-tlb-hl>
                       - <dictionary@x-tlb-hl>hisuba</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>Tapassi</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>lanu</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>si’abassa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>Pi’adu</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’i</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>hucu</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-illu</dictionary@x-tlb-hl>.
                       - Administrator-TZ:<ipa@x-tlb-tz>/ʈɛ.ˈpet̪θ̪/</ipa@x-tlb-tz> <abbr>fut;dyn</abbr> fix-situation, KF:<ipa@x-tlb-kf>/pʰɪ.ˈa.dɯ/</ipa@x-tlb-kf> speak-information-<abbr>psv</abbr>.</sentence>
-                      - Administrator Ṭepet will fix this situation, Piadû was info-spoken to.</details|folding>
+                      - Administrator Ṭepet will fix this situation, Piadû was info-spoken to.</details|folding>
                       - Her Honour will take care of this, Piado was informed.
                       - <details|folding><summary|folding><transliteration@x-tlb-hl>Kulina ru?</transliteration@x-tlb-hl></summary|folding>
                       - <tinellbian@x-tlb-hl>。くえなる。</tinellbian@x-tlb-hl>
