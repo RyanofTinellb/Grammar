@@ -27,7 +27,7 @@ dt {
     color: yellow;
     padding-inline-start: 2em;
     margin-block: 3lh 1.5lh;
-    white-space: nowrap;
+    /* white-space: nowrap; */
 }
 
 h1 {
@@ -43,7 +43,7 @@ h1 a:visited {
 
 h2,
 dt {
-    min-width: 90%;
+    width: 90%;
     background-color: rebeccapurple;
 }
 
@@ -63,28 +63,28 @@ h3 {
 }
 
 h4 {
-    min-width: 70%;
+    width: 70%;
     background-color: #9370B7;
 }
 
 h5 {
-    min-width: 60%;
+    width: 60%;
     background-color: #5E4C70;
 }
 
 h6.h6 {
-    min-width: 45%;
+    width: 45%;
     background-color: #5E4C70;
 }
 
 h6.h7 {
-    min-width: 30%;
+    width: 30%;
     /* margin-inline-end: 60%; */
     background-color: #5E4C70;
 }
 
 h6.h8 {
-    min-width: 15%;
+    width: 15%;
     margin-inline-end: 70%;
     background-color: #5E4C70;
 }
@@ -228,20 +228,36 @@ main .interlinear p {
     text-indent: calc(-1 * var(--indent));
 }
 
-main .interlinear .sentence+.word p {
+main .interlinear .sentence {
 
-    font-style: normal;
+    margin-inline-start: 4ch;
 
-    &::before {
-        content: 'lit.: ' open-quote;
-        font-style: italic;
+    +p {
+
+        font-style: normal;
+        font-size: smaller;
+
+        &::before {
+            content: 'lit.: ' open-quote;
+            font-style: italic;
+        }
+
+        &::after {
+            content: close-quote;
+            font-style: italic;
+        }
+
     }
+}
 
-    &::after {
-        content: close-quote;
-        font-style: italic;
-    }
+main .lowrap {
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+}
 
+main .lowrap .word {
+    white-space: nowrap;
 }
 
 main .sample p:has(.tinellbian[lang$="hl"]) {

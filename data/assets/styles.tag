@@ -268,6 +268,19 @@ multiline:
   pipe: <br>
   rank: -100
   type: span
+lowrap:
+  type: wrap
+  keys:
+    'on': alt-L
+    'off': Return
+  open: <div class="lowrap">
+  close: </div>
+  start: ''
+  end: ''
+  inner:
+    start: <span class="word">
+    end: </span>
+  cat: layout
 nextline: span
 overline:
   props:
@@ -294,14 +307,14 @@ sentence:
   key: alt-s
   props:
     left: 50
-  type: interlinear
-  interlinear:
+  type: wrap
+  open: <div class="sentence">
+  close: </div>
+  inner:
     start: <span class="word">
     end: </span>
-  open: <div class="sentence">
   start: <div class="word">
   end: </div>
-  close: </div>
   pipe: '&NoBreak;'
 stars:
   start: <p>
