@@ -41,7 +41,8 @@ h1 a:visited {
     text-decoration: none;
 }
 
-h2, dt {
+h2,
+dt {
     min-width: 90%;
     background-color: rebeccapurple;
 }
@@ -73,19 +74,19 @@ h5 {
 
 h6.h6 {
     min-width: 45%;
-    background-color:  #5E4C70;
+    background-color: #5E4C70;
 }
 
 h6.h7 {
     min-width: 30%;
     /* margin-inline-end: 60%; */
-    background-color:#5E4C70;
+    background-color: #5E4C70;
 }
 
 h6.h8 {
     min-width: 15%;
     margin-inline-end: 70%;
-    background-color:#5E4C70;
+    background-color: #5E4C70;
 }
 
 
@@ -145,7 +146,7 @@ main .hierarchy table td {
 }
 
 main details,
-main details + p {
+main details+p {
     margin-inline-start: calc(2 * var(--default-left));
     padding-inline-start: 0;
 }
@@ -168,7 +169,7 @@ main .wordlist details {
     --default-left: 0;
 }
 
-main .wordlist li + details {
+main .wordlist li+details {
     margin-block-start: var(--wordlist-sep);
 }
 
@@ -177,14 +178,14 @@ main details.example {
 }
 
 main details.example p,
-main details.example + p,
+main details.example+p,
 main details.example summary {
     line-height: 2;
     padding-inline-start: 3rem;
     text-indent: -1rem;
 }
 
-main details.example + p {
+main details.example+p {
     margin-block-end: 1.5lh;
 }
 
@@ -227,6 +228,22 @@ main .interlinear p {
     text-indent: calc(-1 * var(--indent));
 }
 
+main .interlinear .sentence+.word p {
+
+    font-style: normal;
+
+    &::before {
+        content: 'lit.: ' open-quote;
+        font-style: italic;
+    }
+
+    &::after {
+        content: close-quote;
+        font-style: italic;
+    }
+
+}
+
 main .sample p:has(.tinellbian[lang$="hl"]) {
     direction: rtl;
     text-align: right;
@@ -236,31 +253,31 @@ main .sample p:has(.tinellbian[lang$="hl"]) {
 }
 
 main summary {
-    --indent: 
+    --indent:
 }
 
-main summary + p:has(.tinellbian[lang$="hl"]) {
+main summary+p:has(.tinellbian[lang$="hl"]) {
     direction: rtl;
     text-align: right;
     width: fit-content;
     margin-inline-end: calc(2 * var(--indent) + 8ch);
 }
 
-main .wordlist summary + p:has(.tinellbian[lang$="hl"]) {
+main .wordlist summary+p:has(.tinellbian[lang$="hl"]) {
     margin-inline-end: calc(2 * var(--indent));
     margin-block-start: 0.5rem;
 }
 
 
-main .interlinear details + p {
+main .interlinear details+p {
     margin-block-start: 0;
 }
 
-main .interlinear details[open] + p {
+main .interlinear details[open]+p {
     margin-block-start: 0.5lh;
 }
 
-main .interlinear details +p {
+main .interlinear details+p {
     margin-block-end: var(--interlinear-sep);
 }
 
@@ -268,6 +285,7 @@ main .interlinear .paragraph {
     font-family: georgia, serif;
 
 }
+
 /* <div sentence><div word><span word> */
 main .sentence {
     display: flex;
@@ -282,7 +300,7 @@ main .wordlist .sentence {
 }
 
 
-main summary + .sentence {
+main summary+.sentence {
     margin-block-start: 0.5rem;
 }
 
