@@ -27,6 +27,7 @@ dt {
     color: yellow;
     padding-inline-start: 2em;
     margin-block: 3lh 1.5lh;
+    white-space: nowrap;
 }
 
 h1 {
@@ -41,7 +42,7 @@ h1 a:visited {
 }
 
 h2, dt {
-    width: 90%;
+    min-width: 90%;
     background-color: rebeccapurple;
 }
 
@@ -56,33 +57,33 @@ h2 a {
 }
 
 h3 {
-    width: 80%;
+    min-width: 80%;
     background-color: #845BAD;
 }
 
 h4 {
-    width: 70%;
+    min-width: 70%;
     background-color: #9370B7;
 }
 
 h5 {
-    width: 60%;
+    min-width: 60%;
     background-color: #5E4C70;
 }
 
 h6.h6 {
-    width: 45%;
+    min-width: 45%;
     background-color:  #5E4C70;
 }
 
 h6.h7 {
-    width: 30%;
+    min-width: 30%;
     /* margin-inline-end: 60%; */
     background-color:#5E4C70;
 }
 
 h6.h8 {
-    width: 15%;
+    min-width: 15%;
     margin-inline-end: 70%;
     background-color:#5E4C70;
 }
@@ -234,13 +235,22 @@ main .sample p:has(.tinellbian[lang$="hl"]) {
     margin-block-start: 0.5lh;
 }
 
-main details p:has(.tinellbian[lang$="hl"]) {
+main summary {
+    --indent: 
+}
+
+main summary + p:has(.tinellbian[lang$="hl"]) {
     direction: rtl;
     text-align: right;
     width: fit-content;
-    margin-block-end: 0.7lh;
-    margin-inline-end: calc(2 * var(--indent));
+    margin-inline-end: calc(2 * var(--indent) + 8ch);
 }
+
+main .wordlist summary + p:has(.tinellbian[lang$="hl"]) {
+    margin-inline-end: calc(2 * var(--indent));
+    margin-block-start: 0.5rem;
+}
+
 
 main .interlinear details + p {
     margin-block-start: 0;
@@ -263,8 +273,17 @@ main .sentence {
     display: flex;
     flex-wrap: wrap;
     gap: 1em;
-    margin-left: 2ch;
+    margin-inline-start: 8ch;
     line-height: 2;
+}
+
+main .wordlist .sentence {
+    margin-inline-start: 2ch;
+}
+
+
+main summary + .sentence {
+    margin-block-start: 0.5rem;
 }
 
 main .sentence div.word {
@@ -273,10 +292,11 @@ main .sentence div.word {
     white-space: nowrap;
 }
 
-main .output {
+main #output {
     position: relative;
 }
 
+/* Lemma and hidden-info are used in sca pages */
 main .lemma .hidden-info {
     display: none;
     color: red;

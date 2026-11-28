@@ -2,7 +2,7 @@ abbr:
   close: </abbr></dfn>
   keys:
     'off': space
-    'on': Alt-G
+    'on': alt-G
   open: <dfn><abbr class="glossary" title="
   param:
     string: $lookup$|$text$
@@ -15,7 +15,7 @@ abbr:
   type: span
   cat: format
 abternal:
-  key: Alt-a
+  key: alt-a
   param:
     string: $link$|$text$
     link: $grammar(lookup)$
@@ -30,7 +30,7 @@ b:
     bold: true
 block:
   cat: wordlist
-  key: Alt-b
+  key: alt-b
   pipe: ''
   prequel: <li>
   sequel: </li>
@@ -57,7 +57,7 @@ cite:
   cat: format
   keys:
     'off': Return
-    'on': Alt-c
+    'on': alt-c
   props:
     italics: true
 code:
@@ -81,7 +81,7 @@ desktop:
   type: div
   cat: layout
 details|example:
-  key: Alt-E
+  key: alt-E
   pipe: '&NoBreak;'
   props:
     background: '#cfc'
@@ -89,7 +89,7 @@ details|example:
   end: </p>
   type: block
 details|folding:
-  key: Alt-F
+  key: alt-F
   pipe: '&NoBreak;'
   start: <p>
   end: </p>
@@ -101,7 +101,7 @@ details|sample:
 dictionary:
   keys:
     'off': space
-    'on': Alt-n
+    'on': alt-n
   language: true
   param:
     string: $link$|$text$
@@ -128,7 +128,7 @@ dl:
   props:
     background: '#ccccdd'
 external:
-  key: Alt-e
+  key: alt-e
   param:
     string: $lookup$|$node$
     category: external
@@ -138,7 +138,7 @@ external:
 gloss:
   keys:
     'off': Return
-    'on': Alt-g
+    'on': alt-g
   props:
     italics: true
   type: span
@@ -218,7 +218,7 @@ internal:
   props:
     colour: blue
     underline: true
-  key: Alt-I
+  key: alt-I
   type: anchor
 internal-script:
   close: '></script>'
@@ -232,7 +232,7 @@ internal-script:
 ipa:
   keys:
     'off': Return
-    'on': Alt-i
+    'on': alt-i
   language: true
   props:
     font: lucida sans unicode
@@ -250,7 +250,7 @@ literal:
   type: div
   cat: interlinear
   keys:
-    'on': l
+    'on': alt-l
     'off': Return
   props:
     italics: true
@@ -291,6 +291,7 @@ script:
     background: '#cc3'
   type: line
 sentence:
+  key: alt-s
   props:
     left: 50
   type: interlinear
@@ -360,7 +361,7 @@ tinellbian:
   keep_tags: true
   keys:
     'off': space
-    'on': Alt-t
+    'on': alt-t
   language: true
   props:
     font: tinellbian
@@ -369,14 +370,14 @@ tinellbian:
 transliteration:
   keys:
     'off': Return
-    'on': Alt-T
+    'on': alt-T
   language: true
   props:
     bold: true
     ime: transliteration
   type: span
 ul:
-  key: Alt-U
+  key: alt-U
   type: ul
 ul#features:
   props:
@@ -387,7 +388,7 @@ ul#rewrite:
     background: '#ffc'
   type: ul
 wordlist:
-  key: Alt-W
+  key: alt-W
   props:
     background: '#ffc'
   type: ul
