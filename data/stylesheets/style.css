@@ -252,7 +252,7 @@ main .interlinear .sentence {
 
 main .lowrap {
     display: flex;
-    flex-direction: row-reverse;
+    /* flex-direction: row-reverse; */
     flex-wrap: wrap;
 }
 
@@ -266,6 +266,10 @@ main .sample p:has(.tinellbian[lang$="hl"]) {
     letter-spacing: 0.1em;
     line-height: 1.7lh;
     margin-block-start: 0.5lh;
+}
+
+main summary+.lowrap {
+    margin-block-end: 0.5rem;
 }
 
 main summary+.lowrap:has(.tinellbian[lang$="hl"]) {
@@ -312,8 +316,8 @@ main .wordlist .sentence {
 }
 
 
-main summary+.sentence {
-    margin-block-start: 0.5rem;
+main summary {
+    margin-block-end: 0.5rem;
 }
 
 main .sentence div.word {

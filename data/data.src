@@ -2760,7 +2760,7 @@ entries:
                     Sample Text:
                       children: {}
                       date: '2026-11-29'
-                      position: '663.14'
+                      position: '669.8'
                       text:
                       - <h1>Sample Text</h1>
                       - This comes from an early draft of <cite><abternal>Prelude</abternal></cite>, the first chapter of <cite><abternal>The Crackled Egg</abternal></cite>, from <cite><abternal>The Coelacanth Quartet</abternal></cite>
