@@ -268,18 +268,14 @@ main .sample p:has(.tinellbian[lang$="hl"]) {
     margin-block-start: 0.5lh;
 }
 
-main summary {
-    --indent:
-}
-
-main summary+p:has(.tinellbian[lang$="hl"]) {
+main summary+.lowrap:has(.tinellbian[lang$="hl"]) {
     direction: rtl;
     text-align: right;
     width: fit-content;
     margin-inline-end: calc(2 * var(--indent) + 8ch);
 }
 
-main .wordlist summary+p:has(.tinellbian[lang$="hl"]) {
+main .wordlist summary+.lowrap:has(.tinellbian[lang$="hl"]) {
     margin-inline-end: calc(2 * var(--indent));
     margin-block-start: 0.5rem;
 }
