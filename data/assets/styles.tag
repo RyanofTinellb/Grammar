@@ -76,7 +76,7 @@ default:
     size: 16
 desktop:
   props:
-    background: '#ff33ff'
+    background: '#f3f'
   rank: 150
   type: div
   cat: layout
@@ -126,7 +126,7 @@ dl:
   end: </dd>
   pipe: </dt><dd>
   props:
-    background: '#ccccdd'
+    background: '#ccd'
 external:
   key: alt-e
   param:
@@ -260,7 +260,7 @@ message:
   type: div
 mobile:
   props:
-    background: '#ffff33'
+    background: '#ff3'
   rank: 150
   type: div
   cat: layout

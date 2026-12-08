@@ -388,12 +388,12 @@ entries:
                       - <h1>Sample Text</h1>
                       - <message>In this section, I am translating a text into High Lulani, and then evolving the language into its Demotic form.</message>
                       - This is from an early draft of <cite><abternal>Waterfall</abternal></cite>, the second chapter of <cite><abternal>The Crackled Egg</abternal></cite>, from <cite><abternal>The Coelacanth Quartet</abternal></cite>.
-                      - <details|folding><summary|folding><transliteration@x-tlb-hl>Tosöliyi hisuban Losübimalu Cixiqqa Menikizbotu eriIlröni kwaxtoj maloceni.</transliteration@x-tlb-hl></summary|folding>
+                      - <details|folding><summary|folding><transliteration@x-tlb-dl>Tosöliyi hisuban Losübimalu Cixiqqa Menikizbotu eriIlröni kwaxtoj maloceni.</transliteration@x-tlb-dl></summary|folding>
                       - Tussuli’i hisubaqa Lusubimalu Tisiqq·qa Manikisabutu ’ariLaruni ku’ajjatuja malucani.
                       - <dictionary@x-tlb-hl>Tussuli</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>’i</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>hisuba</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>Lusubi</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>malu</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>tisiqqi</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-qa</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>maniki</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>-sabutu</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>’ari</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>Laruni</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>ku-</dictionary@x-tlb-hl>|<dictionary@x-tlb-hl>’ajjatuja</dictionary@x-tlb-hl> <dictionary@x-tlb-hl>malu</dictionary@x-tlb-hl>-<dictionary@x-tlb-hl>cani</dictionary@x-tlb-hl>.</details|folding>
                       - When Tussol, head of the Department of Intercultural Relations at Lusov University, reached his office that morning, he found Lharen already waiting outside.
-                      - <details|folding>Jusi ’i li mihu ~~~ luxxa
-                      - </details|folding>He bade her wait for a few moments longer while he set himself up inside.
+                      - <details|folding>Jusi ’i li mihu ~~~ luxxa</details|folding>
+                      - He bade her wait for a few moments longer while he set himself up inside.
                       title: Demotic Lulani Sample Text - A Grammar of the Tinellbian Languages
                     Morphology:
                       title: ''
@@ -2760,7 +2760,7 @@ entries:
                     Sample Text:
                       children: {}
                       date: '2026-11-29'
-                      position: '669.8'
+                      position: '670.13'
                       text:
                       - <h1>Sample Text</h1>
                       - This comes from an early draft of <cite><abternal>Prelude</abternal></cite>, the first chapter of <cite><abternal>The Crackled Egg</abternal></cite>, from <cite><abternal>The Coelacanth Quartet</abternal></cite>

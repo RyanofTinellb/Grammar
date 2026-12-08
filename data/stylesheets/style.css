@@ -107,7 +107,7 @@ main ul.hyphen-bullets {
 }
 
 main table {
-    margin-inline-start: clamp(0em, 5%, 1em);
+    margin-inline: auto;
     margin-block: 2em;
 }
 
@@ -362,4 +362,33 @@ main .lemma:hover .hidden-info {
         left: -2ch;
         top: -2lh;
     }
+}
+
+@media print {
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    dt {
+        color: black;
+        background-color: white;
+        break-after: avoid-page;
+    }
+
+    h2 {
+        break-before: page;
+    }
+
+    h2, h3, h4, h5 {
+        break-before: page;
+    }
+
+    .wordlist {
+        break-inside: avoid-page;
+        break-before: avoid-page;
+    }
+
 }
